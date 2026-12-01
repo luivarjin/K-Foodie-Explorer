@@ -1,0 +1,63 @@
+K-FOODIE RESTAURANT STATISTICS REPORT
+=============================================
+
+Total restaurant records: 120,077
+Records without a recognized Seoul district: 2
+Restaurants shown on the map: 109,220
+
+RESTAURANTS BY DISTRICT
+------------------------------
+Gangnam-gu: 12,228 (10.18%)
+Mapo-gu: 7,805 (6.50%)
+Songpa-gu: 7,012 (5.84%)
+Yeongdeungpo-gu: 6,779 (5.65%)
+Jongno-gu: 6,630 (5.52%)
+Jung-gu: 6,294 (5.24%)
+Seocho-gu: 5,562 (4.63%)
+Gangseo-gu: 5,476 (4.56%)
+Yongsan-gu: 5,132 (4.27%)
+Gwanak-gu: 4,623 (3.85%)
+Gwangjin-gu: 4,209 (3.51%)
+Seongdong-gu: 3,959 (3.30%)
+Guro-gu: 3,947 (3.29%)
+Gangdong-gu: 3,947 (3.29%)
+Dongdaemun-gu: 3,891 (3.24%)
+Seongbuk-gu: 3,769 (3.14%)
+Eunpyeong-gu: 3,658 (3.05%)
+Seodaemun-gu: 3,539 (2.95%)
+Nowon-gu: 3,535 (2.94%)
+Jungnang-gu: 3,454 (2.88%)
+Gangbuk-gu: 3,233 (2.69%)
+Dongjak-gu: 3,129 (2.61%)
+Geumcheon-gu: 3,052 (2.54%)
+Yangcheon-gu: 3,034 (2.53%)
+Dobong-gu: 2,178 (1.81%)
+
+TOP 10 RESTAURANT CATEGORIES
+------------------------------
+Korean: 50,554 (42.10%)
+Other: 21,409 (17.83%)
+Pub / Chicken: 8,685 (7.23%)
+Western: 8,635 (7.19%)
+Street Food: 7,394 (6.16%)
+Japanese: 6,975 (5.81%)
+Chinese: 4,810 (4.01%)
+International: 2,142 (1.78%)
+Traditional Pubs: 1,661 (1.38%)
+Fried Chicken: 1,597 (1.33%)
+
+RESTAURANT DATA AVAILABILITY
+------------------------------
+Phone numbers: 41,528 / 120,077 (34.58%)
+Representative menus: 112 / 120,077 (0.09%)
+Opening hours: 245 / 120,077 (0.20%)
+Websites: 69 / 120,077 (0.06%)
+English names: 120,076 / 120,077 (100.00%)
+Contact information: 41,528 / 120,077 (34.58%)
+
+DATASET INFORMATION
+------------------------------
+The database contains Seoul restaurant records.
+It is not a nationwide restaurant database.
+Customer ratings and verified menu prices are not available for the full dataset.
+Information availability varies between restaurant records.
